@@ -75,42 +75,42 @@
   <header class="bg-gradient-to-br from-[#16062C] via-doshisha-dark to-doshisha-purple text-white shadow-md border-b border-doshisha-gold/35">
     <div class="max-w-5xl mx-auto px-4 py-6 sm:px-6 sm:py-8">
       <!-- Event Badge & Quick Campus Venue Buttons -->
-      <div class="flex flex-wrap items-center justify-between gap-3 mb-3.5">
-        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-white/10 text-amber-200 border border-doshisha-gold/45">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-4">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase bg-white/10 text-amber-200 border border-doshisha-gold/45 w-fit">
           <i class="fa-solid fa-university text-doshisha-gold"></i>
           VALUISM 2026 · KYOTO · DOSHISHA UNIVERSITY
         </span>
 
-        <div class="flex flex-wrap items-center gap-2">
+        <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2">
           <a
             href="https://maps.app.goo.gl/hHXxCYtavP4ggZCu8?g_st=ifm"
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-doshisha-gold text-doshisha-dark hover:bg-amber-300 transition shadow-xs"
+            class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-sm font-bold bg-doshisha-gold text-doshisha-dark hover:bg-amber-300 transition shadow-xs"
           >
             <i class="fa-solid fa-location-dot"></i>
-            <span>Kambaikan Building</span>
-            <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+            <span>Kambaikan</span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
           </a>
 
           <a
             href="https://maps.app.goo.gl/F89sweU1UTUAScwH9?g_st=ifm"
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white/15 hover:bg-white/25 text-white border border-doshisha-gold/60 transition shadow-xs"
+            class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-sm font-bold bg-white/15 hover:bg-white/25 text-white border border-doshisha-gold/60 transition shadow-xs"
           >
             <i class="fa-solid fa-location-dot text-doshisha-gold"></i>
-            <span>Shinmachi Campus</span>
-            <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+            <span>Shinmachi</span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
           </a>
         </div>
       </div>
 
       <!-- Main Title & Concise Subtitle -->
-      <h1 class="font-serif text-2xl sm:text-4xl font-bold tracking-tight text-white">
+      <h1 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-white">
         Imadegawa Area &amp; Food Guide
       </h1>
-      <p class="mt-2 text-sm sm:text-base text-purple-100 max-w-2xl leading-relaxed">
+      <p class="mt-2.5 text-base text-purple-100 max-w-2xl leading-relaxed">
         Quick-reference convenience stores, lunch spots, cafes, dinner places, and pharmacies around
         <strong class="text-white font-semibold">Doshisha University (Kambaikan Building &amp; Shinmachi Campus)</strong>.
       </p>
@@ -125,20 +125,20 @@
     <!-- Sticky Search & Category Filter Bar -->
     <section
       aria-label="Search and filter locations"
-      class="sticky top-0 z-20 bg-washi/95 backdrop-blur-md pt-2 pb-3 border-b border-stone-200/90 mb-5"
+      class="sticky top-0 z-20 bg-washi/95 backdrop-blur-md pt-2 pb-3.5 border-b border-stone-200/90 mb-5"
     >
       <!-- Live Search Bar with Clear ('×') Button (16px font-size prevents iOS auto-zoom) -->
       <div class="relative mb-3">
-        <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-doshisha-purple">
-          <i class="fa-solid fa-magnifying-glass text-sm"></i>
+        <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-4 text-doshisha-purple">
+          <i class="fa-solid fa-magnifying-glass text-base"></i>
         </div>
         <input
           id="searchInput"
           type="text"
           autocomplete="off"
-          placeholder="Search name, Japanese (今出川, 新町), tags (Lunch & Dinner, ATM), or description..."
+          placeholder="Search name, Japanese (今出川, 新町), tags..."
           aria-label="Search locations"
-          class="w-full pl-10 pr-10 py-2.5 bg-white border border-stone-300 rounded-xl text-base text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-doshisha-purple focus:border-doshisha-purple shadow-2xs transition"
+          class="w-full pl-11 pr-11 py-3 bg-white border border-stone-300 rounded-xl text-base text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-doshisha-purple focus:border-doshisha-purple shadow-2xs transition"
         />
         <button
           id="clearSearchBtn"
@@ -147,7 +147,7 @@
           aria-label="Clear search text"
           class="hidden absolute inset-y-0 right-0 flex items-center pr-3 text-slate-400 hover:text-doshisha-purple cursor-pointer"
         >
-          <span class="w-6 h-6 rounded-full bg-stone-100 hover:bg-doshisha-soft flex items-center justify-center text-sm font-bold">
+          <span class="w-7 h-7 rounded-full bg-stone-100 hover:bg-doshisha-soft flex items-center justify-center text-base font-bold">
             &times;
           </span>
         </button>
@@ -166,10 +166,10 @@
 
     <!-- Results Count Row -->
     <div class="flex items-center justify-between gap-2 mb-4 px-0.5">
-      <p id="resultsCounter" class="text-xs sm:text-sm font-semibold text-doshisha-dark">
+      <p id="resultsCounter" class="text-sm font-semibold text-doshisha-dark">
         Showing all 24 locations
       </p>
-      <p class="text-xs text-slate-500">
+      <p class="text-xs sm:text-sm text-slate-500">
         Walk times from Kambaikan
       </p>
     </div>
@@ -190,18 +190,18 @@
       <div class="w-12 h-12 rounded-full bg-doshisha-soft text-doshisha-purple flex items-center justify-center mx-auto mb-3 text-lg">
         <i class="fa-solid fa-compass"></i>
       </div>
-      <h2 class="font-serif text-lg font-bold text-doshisha-dark">
+      <h2 class="font-serif text-xl font-bold text-doshisha-dark">
         No matching spots found
       </h2>
-      <p class="text-sm text-slate-500 mt-1 max-w-md mx-auto">
+      <p class="text-base text-slate-500 mt-1 max-w-md mx-auto">
         Try a different keyword or reset your active search and category filters.
       </p>
       <button
         id="resetFiltersBtn"
         type="button"
-        class="mt-4 inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-doshisha-purple hover:bg-doshisha-accent text-white text-sm font-semibold transition cursor-pointer shadow-xs"
+        class="mt-4 inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-doshisha-purple hover:bg-doshisha-accent text-white text-base font-semibold transition cursor-pointer shadow-xs"
       >
-        <i class="fa-solid fa-rotate-left text-xs text-doshisha-gold"></i>
+        <i class="fa-solid fa-rotate-left text-sm text-doshisha-gold"></i>
         <span>Reset filters</span>
       </button>
     </div>
@@ -211,12 +211,12 @@
   <!-- 3. FOOTER                                                             -->
   <!-- ===================================================================== -->
   <footer class="bg-doshisha-dark text-purple-100 border-t border-doshisha-gold/30 py-6 px-4 sm:px-6">
-    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left text-xs sm:text-sm">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left text-sm">
       <p class="font-serif font-semibold text-white">
         Valuism 2026 &middot; Doshisha University (Imadegawa &amp; Shinmachi, Kyoto)
       </p>
       <p class="text-purple-200/85">
-        Venues: Kambaikan &amp; Shinmachi Campus &middot; Tap any card&rsquo;s Google Maps button for walking directions
+        Venues: Kambaikan &amp; Shinmachi Campus &middot; Tap Google Maps for walking directions
       </p>
     </div>
   </footer>
@@ -661,13 +661,13 @@
             role="tab"
             aria-selected="${isActive}"
             data-category="${cat.id}"
-            class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap border transition cursor-pointer ${
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap border transition cursor-pointer ${
               isActive ? activeStyle : inactiveStyle
             }"
           >
             <i class="fa-solid ${cat.icon} text-xs ${isActive ? "text-doshisha-gold" : ""}"></i>
             <span>${cat.label}</span>
-            <span class="px-1.5 py-0.5 rounded-full text-xs font-bold ${
+            <span class="px-2 py-0.5 rounded-full text-xs font-bold ${
               isActive ? "bg-white/20 text-white" : "bg-stone-100 text-slate-600"
             }">${count}</span>
           </button>
@@ -718,42 +718,42 @@
                 : isKeyHighlight
                 ? "bg-doshisha-soft text-doshisha-purple border-purple-200 font-semibold"
                 : "bg-stone-100 text-slate-700 border-stone-200";
-              return `<span class="inline-block px-2.5 py-0.5 rounded-md text-xs border ${pillClass}">${tag}</span>`;
+              return `<span class="inline-block px-3 py-1 rounded-md text-xs sm:text-sm border ${pillClass}">${tag}</span>`;
             })
             .join("");
 
           const jpNameHtml = spot.jpName
-            ? `<p class="text-xs sm:text-sm text-slate-500 font-medium mt-0.5 mb-2.5">${spot.jpName}</p>`
-            : `<div class="mb-2.5"></div>`;
+            ? `<p class="text-sm text-slate-500 font-medium mt-1 mb-3">${spot.jpName}</p>`
+            : `<div class="mb-3"></div>`;
 
           return `
-            <article class="location-card bg-white rounded-2xl p-4 sm:p-5 border border-stone-200/90 shadow-2xs flex flex-col justify-between">
+            <article class="location-card bg-white rounded-2xl p-5 border border-stone-200/90 shadow-2xs flex flex-col justify-between">
               <div>
                 <!-- Top Metadata: Category Badge + Walk Time & Distance -->
-                <div class="flex items-center justify-between gap-2 mb-2.5">
-                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold border ${meta.badgeClass}">
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="inline-flex items-center px-3 py-1 rounded-full text-xs sm:text-sm font-semibold border ${meta.badgeClass}">
                     ${meta.label}
                   </span>
-                  <span class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-doshisha-dark bg-doshisha-soft/80 px-2.5 py-0.5 rounded-full border border-purple-200/70">
+                  <span class="inline-flex items-center gap-1.5 text-sm font-semibold text-doshisha-dark bg-doshisha-soft/80 px-3 py-1 rounded-full border border-purple-200/70">
                     <i class="fa-solid fa-person-walking text-doshisha-purple"></i>
                     <span>${spot.walkMinutes} min &middot; ${spot.distanceMeters}m</span>
                   </span>
                 </div>
 
                 <!-- English Name & Japanese Name -->
-                <h3 class="font-serif text-base sm:text-lg font-bold text-slate-900 leading-snug">
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-slate-900 leading-snug">
                   ${spot.name}
                 </h3>
                 ${jpNameHtml}
 
                 <!-- Concise Description -->
-                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                <p class="text-base text-slate-600 leading-relaxed mb-4">
                   ${spot.description}
                 </p>
               </div>
 
               <!-- Bottom Row: Standardized Tags & Google Maps Button -->
-              <div class="pt-3 border-t border-stone-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="pt-3.5 border-t border-stone-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <div class="flex flex-wrap gap-1.5">
                   ${tagPillsHtml}
                 </div>
@@ -762,7 +762,7 @@
                   href="${spot.mapUrl}"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-doshisha-purple hover:bg-doshisha-accent text-white text-xs sm:text-sm font-semibold whitespace-nowrap transition shadow-2xs shrink-0"
+                  class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-doshisha-purple hover:bg-doshisha-accent text-white text-sm font-semibold whitespace-nowrap transition shadow-2xs shrink-0"
                 >
                   <i class="fa-solid fa-map-pin text-doshisha-gold"></i>
                   <span>Google Maps</span>
